@@ -1,0 +1,5 @@
+Got Lost
+주요 영향 변수:
+- click_Button (2): 0.146
+- click_Button: 0.126
+- click_Button (1): 0.123

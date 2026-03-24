@@ -1,0 +1,65 @@
+{
+    "state": "None",
+    "mouseIdleTime": 2.859025001525879,
+    "mouseMoveTime": 0.6629950404167175,
+    "clickCount": 8,
+    "clickAccuracy": 0.875,
+    "totalTime": 13.505014419555664,
+    "clickedButtonList": [
+        "Settings",
+        "Reset",
+        "Back",
+        "Start",
+        "New",
+        "Start",
+        "Button"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Reset",
+            "value": 1
+        },
+        {
+            "key": "Back",
+            "value": 1
+        },
+        {
+            "key": "Start",
+            "value": 2
+        },
+        {
+            "key": "New",
+            "value": 1
+        },
+        {
+            "key": "Button",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 3.9362947940826418
+        },
+        {
+            "key": "SettingsPage",
+            "value": 6.178255081176758
+        },
+        {
+            "key": "StartPage",
+            "value": 0.9454498291015625
+        },
+        {
+            "key": "NewGamePage",
+            "value": 1.3082656860351563
+        },
+        {
+            "key": "UIPage",
+            "value": 1.136749267578125
+        }
+    ]
+}

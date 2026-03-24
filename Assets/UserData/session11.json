@@ -1,0 +1,103 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 4.52578067779541,
+    "mouseMoveTime": 1.6129800081253052,
+    "clickCount": 29,
+    "clickAccuracy": 0.8620689511299133,
+    "totalTime": 33.450538635253909,
+    "clickedButtonList": [
+        "Start",
+        "New",
+        "Default Settings 3",
+        "Default Settings 2",
+        "Default Settings",
+        "Back",
+        "Back",
+        "Settings",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Default Settings",
+        "Default Settings",
+        "Default Settings 2",
+        "Start",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Start",
+            "value": 3
+        },
+        {
+            "key": "New",
+            "value": 2
+        },
+        {
+            "key": "Default Settings 3",
+            "value": 2
+        },
+        {
+            "key": "Default Settings 2",
+            "value": 3
+        },
+        {
+            "key": "Default Settings",
+            "value": 4
+        },
+        {
+            "key": "Back",
+            "value": 3
+        },
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Base",
+            "value": 2
+        },
+        {
+            "key": "Inputs",
+            "value": 2
+        },
+        {
+            "key": "Graphics",
+            "value": 2
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 3.5836241245269777
+        },
+        {
+            "key": "StartPage",
+            "value": 4.142694473266602
+        },
+        {
+            "key": "NewGamePage",
+            "value": 17.343772888183595
+        },
+        {
+            "key": "SettingsPage",
+            "value": 7.317826271057129
+        },
+        {
+            "key": "UIPage",
+            "value": 1.0626220703125
+        }
+    ]
+}

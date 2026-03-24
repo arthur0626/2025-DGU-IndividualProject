@@ -1,0 +1,99 @@
+{
+    "state": "Misclick",
+    "mouseIdleTime": 0.0,
+    "mouseMoveTime": 1.7264825105667115,
+    "clickCount": 25,
+    "clickAccuracy": 0.8399999737739563,
+    "totalTime": 25.068275451660158,
+    "clickedButtonList": [
+        "Settings",
+        "Inputs",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Inputs",
+        "Graphics",
+        "Sounds",
+        "Graphics",
+        "Sounds",
+        "Others",
+        "Sounds",
+        "Others",
+        "Confirm",
+        "Back",
+        "Settings",
+        "Back",
+        "Start",
+        "New",
+        "Start",
+        "Button (2)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 2
+        },
+        {
+            "key": "Inputs",
+            "value": 3
+        },
+        {
+            "key": "Base",
+            "value": 1
+        },
+        {
+            "key": "Graphics",
+            "value": 3
+        },
+        {
+            "key": "Sounds",
+            "value": 3
+        },
+        {
+            "key": "Others",
+            "value": 2
+        },
+        {
+            "key": "Confirm",
+            "value": 1
+        },
+        {
+            "key": "Back",
+            "value": 2
+        },
+        {
+            "key": "Start",
+            "value": 2
+        },
+        {
+            "key": "New",
+            "value": 1
+        },
+        {
+            "key": "Button (2)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 4.030909538269043
+        },
+        {
+            "key": "SettingsPage",
+            "value": 16.587345123291017
+        },
+        {
+            "key": "StartPage",
+            "value": 1.648122787475586
+        },
+        {
+            "key": "NewGamePage",
+            "value": 1.969980239868164
+        },
+        {
+            "key": "UIPage",
+            "value": 0.8319168090820313
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "state": "None",
+    "mouseIdleTime": 0.0,
+    "mouseMoveTime": 1.379934310913086,
+    "clickCount": 27,
+    "clickAccuracy": 0.6296296119689941,
+    "totalTime": 18.52317237854004,
+    "clickedButtonList": [
+        "Settings",
+        "Inputs",
+        "Inputs",
+        "Graphics",
+        "Sounds",
+        "Others",
+        "Graphics",
+        "Base",
+        "Sounds",
+        "Reset",
+        "Confirm",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Start",
+        "Button"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Inputs",
+            "value": 2
+        },
+        {
+            "key": "Graphics",
+            "value": 2
+        },
+        {
+            "key": "Sounds",
+            "value": 2
+        },
+        {
+            "key": "Others",
+            "value": 1
+        },
+        {
+            "key": "Base",
+            "value": 1
+        },
+        {
+            "key": "Reset",
+            "value": 1
+        },
+        {
+            "key": "Confirm",
+            "value": 1
+        },
+        {
+            "key": "Back",
+            "value": 1
+        },
+        {
+            "key": "Start",
+            "value": 2
+        },
+        {
+            "key": "New",
+            "value": 1
+        },
+        {
+            "key": "Default Settings",
+            "value": 1
+        },
+        {
+            "key": "Button",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 3.123502016067505
+        },
+        {
+            "key": "SettingsPage",
+            "value": 11.413912773132325
+        },
+        {
+            "key": "StartPage",
+            "value": 0.6505260467529297
+        },
+        {
+            "key": "NewGamePage",
+            "value": 2.4434738159179689
+        },
+        {
+            "key": "UIPage",
+            "value": 0.8917579650878906
+        }
+    ]
+}

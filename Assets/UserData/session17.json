@@ -1,0 +1,97 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 1.2188572883605958,
+    "mouseMoveTime": 1.5975838899612427,
+    "clickCount": 36,
+    "clickAccuracy": 0.5277777910232544,
+    "totalTime": 25.8843936920166,
+    "clickedButtonList": [
+        "Settings",
+        "Graphics",
+        "Inputs",
+        "Base",
+        "Sounds",
+        "Others",
+        "Sounds",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Others",
+        "Sounds",
+        "Inputs",
+        "Confirm",
+        "Back",
+        "Start",
+        "New",
+        "Start",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Graphics",
+            "value": 2
+        },
+        {
+            "key": "Inputs",
+            "value": 3
+        },
+        {
+            "key": "Base",
+            "value": 2
+        },
+        {
+            "key": "Sounds",
+            "value": 3
+        },
+        {
+            "key": "Others",
+            "value": 2
+        },
+        {
+            "key": "Confirm",
+            "value": 1
+        },
+        {
+            "key": "Back",
+            "value": 1
+        },
+        {
+            "key": "Start",
+            "value": 2
+        },
+        {
+            "key": "New",
+            "value": 1
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 3.3012924194335939
+        },
+        {
+            "key": "SettingsPage",
+            "value": 19.118202209472658
+        },
+        {
+            "key": "StartPage",
+            "value": 0.9333095550537109
+        },
+        {
+            "key": "NewGamePage",
+            "value": 1.6076526641845704
+        },
+        {
+            "key": "UIPage",
+            "value": 0.9239368438720703
+        }
+    ]
+}

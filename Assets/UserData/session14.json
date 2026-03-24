@@ -1,0 +1,85 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 0.1481616199016571,
+    "mouseMoveTime": 1.085644245147705,
+    "clickCount": 15,
+    "clickAccuracy": 1.0,
+    "totalTime": 18.58452033996582,
+    "clickedButtonList": [
+        "Start",
+        "New",
+        "Back",
+        "Continue",
+        "File1",
+        "File2",
+        "File3",
+        "File1",
+        "File2",
+        "File3",
+        "Back",
+        "New",
+        "Default Settings",
+        "Start",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Start",
+            "value": 2
+        },
+        {
+            "key": "New",
+            "value": 2
+        },
+        {
+            "key": "Back",
+            "value": 2
+        },
+        {
+            "key": "Continue",
+            "value": 1
+        },
+        {
+            "key": "File1",
+            "value": 2
+        },
+        {
+            "key": "File2",
+            "value": 2
+        },
+        {
+            "key": "File3",
+            "value": 2
+        },
+        {
+            "key": "Default Settings",
+            "value": 1
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 4.605038166046143
+        },
+        {
+            "key": "StartPage",
+            "value": 2.72291898727417
+        },
+        {
+            "key": "NewGamePage",
+            "value": 4.038213729858398
+        },
+        {
+            "key": "ContinuePage",
+            "value": 6.325653076171875
+        },
+        {
+            "key": "UIPage",
+            "value": 0.8926963806152344
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "state": "Misclick",
+    "mouseIdleTime": 2.3391172885894777,
+    "mouseMoveTime": 1.0174062252044678,
+    "clickCount": 26,
+    "clickAccuracy": 0.5384615659713745,
+    "totalTime": 20.386625289916993,
+    "clickedButtonList": [
+        "Start",
+        "New",
+        "Back",
+        "Continue",
+        "File3",
+        "File3",
+        "Back",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Start",
+        "Button (2)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Start",
+            "value": 3
+        },
+        {
+            "key": "New",
+            "value": 2
+        },
+        {
+            "key": "Back",
+            "value": 3
+        },
+        {
+            "key": "Continue",
+            "value": 1
+        },
+        {
+            "key": "File3",
+            "value": 2
+        },
+        {
+            "key": "Default Settings 2",
+            "value": 1
+        },
+        {
+            "key": "Default Settings 3",
+            "value": 1
+        },
+        {
+            "key": "Button (2)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 2.95188307762146
+        },
+        {
+            "key": "StartPage",
+            "value": 6.441356658935547
+        },
+        {
+            "key": "NewGamePage",
+            "value": 7.389082431793213
+        },
+        {
+            "key": "ContinuePage",
+            "value": 2.5325870513916017
+        },
+        {
+            "key": "UIPage",
+            "value": 1.07171630859375
+        }
+    ]
+}

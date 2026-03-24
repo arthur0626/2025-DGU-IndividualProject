@@ -1,0 +1,119 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 1.0891212224960328,
+    "mouseMoveTime": 2.1235358715057375,
+    "clickCount": 43,
+    "clickAccuracy": 0.6744186282157898,
+    "totalTime": 37.22787094116211,
+    "clickedButtonList": [
+        "Settings",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Sounds",
+        "Others",
+        "Confirm",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Back",
+        "Back",
+        "Settings",
+        "Graphics",
+        "Sounds",
+        "Inputs",
+        "Confirm",
+        "Confirm",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Start",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 2
+        },
+        {
+            "key": "Base",
+            "value": 1
+        },
+        {
+            "key": "Inputs",
+            "value": 2
+        },
+        {
+            "key": "Graphics",
+            "value": 2
+        },
+        {
+            "key": "Sounds",
+            "value": 2
+        },
+        {
+            "key": "Others",
+            "value": 1
+        },
+        {
+            "key": "Confirm",
+            "value": 3
+        },
+        {
+            "key": "Back",
+            "value": 4
+        },
+        {
+            "key": "Start",
+            "value": 3
+        },
+        {
+            "key": "New",
+            "value": 2
+        },
+        {
+            "key": "Default Settings",
+            "value": 2
+        },
+        {
+            "key": "Default Settings 2",
+            "value": 2
+        },
+        {
+            "key": "Default Settings 3",
+            "value": 2
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 5.410787582397461
+        },
+        {
+            "key": "SettingsPage",
+            "value": 21.59588623046875
+        },
+        {
+            "key": "StartPage",
+            "value": 3.268892288208008
+        },
+        {
+            "key": "NewGamePage",
+            "value": 5.764377593994141
+        },
+        {
+            "key": "UIPage",
+            "value": 1.18792724609375
+        }
+    ]
+}

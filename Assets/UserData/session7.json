@@ -1,0 +1,32 @@
+{
+    "state": "None",
+    "mouseIdleTime": 2.9287021160125734,
+    "mouseMoveTime": 0.2583616077899933,
+    "clickCount": 7,
+    "clickAccuracy": 0.2857142984867096,
+    "totalTime": 7.745820045471191,
+    "clickedButtonList": [
+        "Quit",
+        "Button"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Quit",
+            "value": 1
+        },
+        {
+            "key": "Button",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 6.889950752258301
+        },
+        {
+            "key": "UIPage",
+            "value": 0.8558692932128906
+        }
+    ]
+}

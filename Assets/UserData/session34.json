@@ -1,0 +1,112 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 0.0,
+    "mouseMoveTime": 2.0873358249664308,
+    "clickCount": 48,
+    "clickAccuracy": 0.4583333432674408,
+    "totalTime": 17.196372985839845,
+    "clickedButtonList": [
+        "Settings",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Sounds",
+        "Inputs",
+        "Inputs",
+        "Reset",
+        "Reset",
+        "Confirm",
+        "Back",
+        "Settings",
+        "Back",
+        "Start",
+        "New",
+        "Back",
+        "Continue",
+        "File3",
+        "Back",
+        "New",
+        "Start",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 2
+        },
+        {
+            "key": "Base",
+            "value": 1
+        },
+        {
+            "key": "Inputs",
+            "value": 3
+        },
+        {
+            "key": "Graphics",
+            "value": 1
+        },
+        {
+            "key": "Sounds",
+            "value": 1
+        },
+        {
+            "key": "Reset",
+            "value": 2
+        },
+        {
+            "key": "Confirm",
+            "value": 1
+        },
+        {
+            "key": "Back",
+            "value": 4
+        },
+        {
+            "key": "Start",
+            "value": 2
+        },
+        {
+            "key": "New",
+            "value": 2
+        },
+        {
+            "key": "Continue",
+            "value": 1
+        },
+        {
+            "key": "File3",
+            "value": 1
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 4.940718650817871
+        },
+        {
+            "key": "SettingsPage",
+            "value": 5.981271743774414
+        },
+        {
+            "key": "StartPage",
+            "value": 1.8765087127685547
+        },
+        {
+            "key": "NewGamePage",
+            "value": 1.7167539596557618
+        },
+        {
+            "key": "ContinuePage",
+            "value": 1.0486326217651368
+        },
+        {
+            "key": "UIPage",
+            "value": 1.6324872970581055
+        }
+    ]
+}

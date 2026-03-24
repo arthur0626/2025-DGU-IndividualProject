@@ -1,0 +1,130 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 3.537152051925659,
+    "mouseMoveTime": 2.590667247772217,
+    "clickCount": 60,
+    "clickAccuracy": 0.6666666865348816,
+    "totalTime": 43.334381103515628,
+    "clickedButtonList": [
+        "Settings",
+        "Graphics",
+        "Inputs",
+        "Base",
+        "Others",
+        "Confirm",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Default Settings",
+        "Default Settings 2",
+        "Back",
+        "Back",
+        "Settings",
+        "Base",
+        "Inputs",
+        "Graphics",
+        "Sounds",
+        "Others",
+        "Base",
+        "Confirm",
+        "Inputs",
+        "Confirm",
+        "Graphics",
+        "Confirm",
+        "Sounds",
+        "Confirm",
+        "Others",
+        "Confirm",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Start",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 2
+        },
+        {
+            "key": "Graphics",
+            "value": 3
+        },
+        {
+            "key": "Inputs",
+            "value": 3
+        },
+        {
+            "key": "Base",
+            "value": 3
+        },
+        {
+            "key": "Others",
+            "value": 3
+        },
+        {
+            "key": "Confirm",
+            "value": 6
+        },
+        {
+            "key": "Back",
+            "value": 4
+        },
+        {
+            "key": "Start",
+            "value": 3
+        },
+        {
+            "key": "New",
+            "value": 2
+        },
+        {
+            "key": "Default Settings",
+            "value": 3
+        },
+        {
+            "key": "Default Settings 2",
+            "value": 3
+        },
+        {
+            "key": "Default Settings 3",
+            "value": 2
+        },
+        {
+            "key": "Sounds",
+            "value": 2
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 2.6898229122161867
+        },
+        {
+            "key": "SettingsPage",
+            "value": 23.37020492553711
+        },
+        {
+            "key": "StartPage",
+            "value": 2.545374870300293
+        },
+        {
+            "key": "NewGamePage",
+            "value": 13.885549545288086
+        },
+        {
+            "key": "UIPage",
+            "value": 0.8434295654296875
+        }
+    ]
+}

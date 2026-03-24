@@ -1,0 +1,47 @@
+{
+    "state": "None",
+    "mouseIdleTime": 1.0369375944137574,
+    "mouseMoveTime": 1.4818614721298218,
+    "clickCount": 6,
+    "clickAccuracy": 0.8333333134651184,
+    "totalTime": 8.401203155517579,
+    "clickedButtonList": [
+        "Chat",
+        "News",
+        "Account",
+        "Settings",
+        "Button"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Chat",
+            "value": 1
+        },
+        {
+            "key": "News",
+            "value": 1
+        },
+        {
+            "key": "Account",
+            "value": 1
+        },
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Button",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 4.37579345703125
+        },
+        {
+            "key": "SettingsPage",
+            "value": 4.025409698486328
+        }
+    ]
+}

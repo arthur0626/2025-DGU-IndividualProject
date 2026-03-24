@@ -1,0 +1,135 @@
+{
+    "state": "Got Lost",
+    "mouseIdleTime": 0.9472357630729675,
+    "mouseMoveTime": 1.2266136407852173,
+    "clickCount": 32,
+    "clickAccuracy": 0.78125,
+    "totalTime": 22.540584564208986,
+    "clickedButtonList": [
+        "Start",
+        "Continue",
+        "File3",
+        "File2",
+        "File1",
+        "Back",
+        "Back",
+        "Start",
+        "New",
+        "Default Settings",
+        "Default Settings 2",
+        "Default Settings 3",
+        "Back",
+        "Back",
+        "Settings",
+        "Graphics",
+        "Sounds",
+        "Others",
+        "Reset",
+        "Confirm",
+        "Back",
+        "Start",
+        "Back",
+        "Quit",
+        "Button (1)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Start",
+            "value": 3
+        },
+        {
+            "key": "Continue",
+            "value": 1
+        },
+        {
+            "key": "File3",
+            "value": 1
+        },
+        {
+            "key": "File2",
+            "value": 1
+        },
+        {
+            "key": "File1",
+            "value": 1
+        },
+        {
+            "key": "Back",
+            "value": 6
+        },
+        {
+            "key": "New",
+            "value": 1
+        },
+        {
+            "key": "Default Settings",
+            "value": 1
+        },
+        {
+            "key": "Default Settings 2",
+            "value": 1
+        },
+        {
+            "key": "Default Settings 3",
+            "value": 1
+        },
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Graphics",
+            "value": 1
+        },
+        {
+            "key": "Sounds",
+            "value": 1
+        },
+        {
+            "key": "Others",
+            "value": 1
+        },
+        {
+            "key": "Reset",
+            "value": 1
+        },
+        {
+            "key": "Confirm",
+            "value": 1
+        },
+        {
+            "key": "Quit",
+            "value": 1
+        },
+        {
+            "key": "Button (1)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 4.820512771606445
+        },
+        {
+            "key": "StartPage",
+            "value": 5.698873043060303
+        },
+        {
+            "key": "ContinuePage",
+            "value": 3.452268123626709
+        },
+        {
+            "key": "NewGamePage",
+            "value": 3.6159753799438478
+        },
+        {
+            "key": "SettingsPage",
+            "value": 4.142494201660156
+        },
+        {
+            "key": "UIPage",
+            "value": 0.8104610443115234
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "state": "None",
+    "mouseIdleTime": 0.1664382815361023,
+    "mouseMoveTime": 0.46415239572525027,
+    "clickCount": 2,
+    "clickAccuracy": 1.0,
+    "totalTime": 4.111209869384766,
+    "clickedButtonList": [
+        "Play",
+        "Button"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Play",
+            "value": 1
+        },
+        {
+            "key": "Button",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 0.5883908867835999
+        },
+        {
+            "key": "PlayPage",
+            "value": 3.5228190422058107
+        }
+    ]
+}

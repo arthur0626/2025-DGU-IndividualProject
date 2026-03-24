@@ -1,0 +1,80 @@
+{
+    "state": "Misclick",
+    "mouseIdleTime": 0.20511503517627717,
+    "mouseMoveTime": 0.9776641726493836,
+    "clickCount": 26,
+    "clickAccuracy": 0.692307710647583,
+    "totalTime": 17.546669006347658,
+    "clickedButtonList": [
+        "Settings",
+        "Graphics",
+        "Graphics",
+        "Inputs",
+        "Inputs",
+        "Back",
+        "Start",
+        "New",
+        "Back",
+        "Back",
+        "Start",
+        "New",
+        "Back",
+        "Back",
+        "Start",
+        "New",
+        "Start",
+        "Button (2)"
+    ],
+    "buttonClickCounts": [
+        {
+            "key": "Settings",
+            "value": 1
+        },
+        {
+            "key": "Graphics",
+            "value": 2
+        },
+        {
+            "key": "Inputs",
+            "value": 2
+        },
+        {
+            "key": "Back",
+            "value": 5
+        },
+        {
+            "key": "Start",
+            "value": 4
+        },
+        {
+            "key": "New",
+            "value": 3
+        },
+        {
+            "key": "Button (2)",
+            "value": 1
+        }
+    ],
+    "pageTimeSpent": [
+        {
+            "key": "MainPage",
+            "value": 6.4256272315979
+        },
+        {
+            "key": "SettingsPage",
+            "value": 3.167469024658203
+        },
+        {
+            "key": "StartPage",
+            "value": 3.1178064346313478
+        },
+        {
+            "key": "NewGamePage",
+            "value": 3.5950474739074709
+        },
+        {
+            "key": "UIPage",
+            "value": 1.2407188415527344
+        }
+    ]
+}
